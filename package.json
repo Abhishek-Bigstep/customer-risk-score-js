@@ -1,0 +1,26 @@
+{
+  "name": "customer-risk-score-js",
+  "version": "0.1.0",
+  "description": "A small rules engine that turns onboarding signals (liveness score, document checks, country, age) into a risk score and a reason list.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "risk-rules": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "kyc",
+    "risk-scoring",
+    "ekyc",
+    "onboarding",
+    "rules-engine",
+    "fraud-prevention",
+    "compliance"
+  ],
+  "license": "MIT"
+}
